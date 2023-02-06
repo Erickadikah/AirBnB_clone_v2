@@ -6,6 +6,8 @@ from models import storage
 from models.state import State
 from models.city import City
 
+import utils.transport
+import utils.session
 """
  Objects creations
 """
